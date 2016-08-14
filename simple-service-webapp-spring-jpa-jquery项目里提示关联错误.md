@@ -1,0 +1,1 @@
+您好，学习simple-service-webapp-spring-jpa-jquery项目代码，pom.xml提示错误，错误为“Missing artifact com.example:example-common:jar:1.0-SNAPSHOT”,请问解决。谢谢！
